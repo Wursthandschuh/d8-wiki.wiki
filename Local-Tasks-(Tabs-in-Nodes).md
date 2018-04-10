@@ -1,4 +1,4 @@
-```
+```php
 function my_module_local_tasks_alter(&$local_tasks) {
   // Array of <tasks> you want to sth. with
   $tasks = [
