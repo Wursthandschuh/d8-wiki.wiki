@@ -43,3 +43,25 @@ class MyField extends FieldPluginBase {
 
 }
 ```
+
+
+my_module.views.inc
+```php
+function my_module_views_data_alter(&$data) {
+  $data['rng_custom']['table']['group'] = t('RNG Custom');
+  $data['rng_custom']['table']['join'] = array(
+    // #global is a special flag which let's a table appear all the time.
+    '#global' => array(),
+  );
+
+  $data['my_module']['<foo_bar>'] = [
+    'title' => t('foo bar'),
+    'field' => [
+      'title' => t('bar foo'),
+      'help' => t('foo foo foo foo'),
+      'id' => '<id>',
+    ],
+  ];
+}
+
+```
