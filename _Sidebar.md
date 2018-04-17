@@ -12,4 +12,4 @@
 * Drush
   * [[Delete Entities with Drush]]
 * Updates
-  * [[Updates]]
+  * [[Modul Updates]]
