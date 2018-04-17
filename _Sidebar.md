@@ -11,3 +11,5 @@
   * [[Rendering something with backend theme]]
 * Drush
   * [[Delete Entities with Drush]]
+* Updates
+  * [[Updates]]
